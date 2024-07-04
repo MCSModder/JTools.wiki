@@ -15,6 +15,6 @@ JTools 是觅长生游戏的一个 Mod 工具库，提供了一系列的简化�
 - [地图事件管理器](MapEvent.md)
 - [Next指令扩展](Next/index.md)
 - [额外特性扩展](Seid.md)
-- [Spine动态立绘管理器](Spine/index.md)
+- [Spine动态立绘管理器](https://github.com/MCSModder/JTools/wiki/Spine-%E5%8A%A8%E6%80%81%E7%AB%8B%E7%BB%98%E7%AE%A1%E7%90%86%E5%99%A8)
 - [时间标记管理器](TimeFlag)
 - [其他实用工具]()
