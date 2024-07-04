@@ -86,7 +86,7 @@ SkeletonGraphic 在 UI 层面加载，因此在 Unity 编辑器中需要创建�
 将 AssetBundle 资源存放好后，即可通过 **AssetBundle.Inst.LoadAvatarSpine** 方法来进行加载,之后即可在游戏中看到替换后的效果了。
 
 > 相关 AssetBundle 操作除了参考 [AB资源管理器](https://github.com/MCSModder/JTools/wiki/AB-%E8%B5%84%E6%BA%90%E7%AE%A1%E7%90%86%E5%99%A8)
-> 外，还可参考 [Next指令扩展](../Next/index.md#assetbundle-相关指令) 中的 Spine 部分
+> 外，还可参考 [Next指令扩展](https://github.com/MCSModder/JTools/wiki/Next-%E6%8C%87%E4%BB%A4%E6%89%A9%E5%B1%95#assetbundle-相关指令) 中的 Spine 部分
 
 ### Spine 配置文件
 
