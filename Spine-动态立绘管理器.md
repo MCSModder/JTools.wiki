@@ -29,7 +29,7 @@ SkeletonGraphic 在 UI 层面加载，因此在 Unity 编辑器中需要创建�
 
 ### 创建并调整数据
 
-[文件结构图](小江_Canvas设置.png)
+[文件结构图](https://github.com/MCSModder/JTools/blob/master/Wiki/Spine/%E5%B0%8F%E6%B1%9F_Canvas%E8%AE%BE%E7%BD%AE.png)
 
 ![文件结构图](小江_Canvas设置.png)
 
