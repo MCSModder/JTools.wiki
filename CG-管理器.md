@@ -39,7 +39,7 @@ JTools 提供的静态CG加载方式，与 Next 框架所提供的 CG 显示并�
 
 有关静态CG的相关方法，可以参考下文[CG管理器功能介绍](#cg管理器功能介绍)中的方法介绍。
 
-> 同样的，也可以通过封装好的 Next 指令来便捷调用，相关 Next 指令的介绍请参考[Next 指令扩展](../Next/index.md#cg-相关指令)
+> 同样的，也可以通过封装好的 Next 指令来便捷调用，相关 Next 指令的介绍请参考[Next 指令扩展](https://github.com/MCSModder/JTools/wiki/Next-%E6%8C%87%E4%BB%A4%E6%89%A9%E5%B1%95#cg-相关指令)
 
 ## 动态CG
 
@@ -84,7 +84,7 @@ JTools 同时支持动态 Spine 类型的 CG 显示，可以在游戏内加载�
 在游戏内，可以通过 CGManager.Inst.ShowSpineCg CgManager.Inst.HideSpineCg 方法来显示与隐藏静态CG。
 同时还支持传递自定义事件，在CG切换时提供额外的事件处理。
 
-> 同样的，也可以通过封装好的 Next 指令来便捷调用，相关 Next 指令的介绍请参考[Next 指令扩展](../Next/index.md#cg-相关指令)
+> 同样的，也可以通过封装好的 Next 指令来便捷调用，相关 Next 指令的介绍请参考[Next 指令扩展](https://github.com/MCSModder/JTools/wiki/Next-%E6%8C%87%E4%BB%A4%E6%89%A9%E5%B1%95#cg-相关指令)
 
 ### 动态CG注意事项
 
