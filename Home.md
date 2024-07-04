@@ -9,7 +9,7 @@ JTools 是觅长生游戏的一个 Mod 工具库，提供了一系列的简化�
 ## 目录
 
 - [AB资源管理器](https://github.com/MCSModder/JTools/wiki/AB-%E8%B5%84%E6%BA%90%E7%AE%A1%E7%90%86%E5%99%A8)
-- [CG管理器](CG/index.md)
+- [CG管理器](https://github.com/MCSModder/JTools/wiki/CG%E7%AE%A1%E7%90%86%E5%99%A8)
 - [剧情编辑器](Fungus.md)
 - [日志管理器](Log.md)
 - [地图事件管理器](MapEvent.md)
