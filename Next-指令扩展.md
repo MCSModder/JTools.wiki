@@ -25,7 +25,7 @@
 |-------------|--------------------------------------------|---------------------------|-------------------------------------------------------------------------------------------------------------|
 | DialogEvent | JT_SetAssetBundlePatch<br/>JT_设置AB加载路径     | path (string) 文件存放路径      | 设置AB包资源的加载路径<br/>因为JTools需要同时对多个Mod提供AB资源管理的支持,因此加载路径可能会受其他mod影响发生变动。<br/>建议在每次AB资源加载前,都手动指定一次加载路径          |
 | DialogEvent | JT_LoadAssetBundle<br/>JT_加载AB资源           | fileName (string) AB资源文件名 | 加载指定路径下的一个AB包资源<br/>该方法的原始版本会返回一个AssetBundle数据,但是受限于Next指令的运行模式,所以这里不再返回数据，仅作数据加载用                          |
-| DialogEvent | JT_LoadAvatarSpine<br/>JT_加载所有角色立绘资源       |                           | 加载指定路径下的所有Spine立绘资源<br/>所有的立绘数据会缓存到 SpineManager 之中,相关功能使用可参考[Spine 动态立绘管理器](../Spine/index.md)             |
+| DialogEvent | JT_LoadAvatarSpine<br/>JT_加载所有角色立绘资源       |                           | 加载指定路径下的所有Spine立绘资源<br/>所有的立绘数据会缓存到 SpineManager 之中,相关功能使用可参考[Spine 动态立绘管理器](https://github.com/MCSModder/JTools/wiki/Spine-%E5%8A%A8%E6%80%81%E7%AB%8B%E7%BB%98%E7%AE%A1%E7%90%86%E5%99%A8)             |
 | DialogEvent | JT_LoadScenesAndNoCache<br/> JT_加载所有场景AB资源 |                           | 加载指定路径下的所有场景资源 (包括场景类动态CG资源)<br/>因为场景类资源只需要加载到内存中即可随时访问了，并且仅在场景使用时才会占用资源，故此没有必要针对该类资源做加载优化处理，建议游戏加载时期进行统一加载 |
 | DialogEvent | JT_DestroyAssetBundle<br/>JT_释放AB资源        | fileName (string) AB资源文件名 | 卸载并释放指定名称的AB包资源<br/>仅针对常规资源类AB资源，场景类资源无法通过该方法进行资源释放                                                         |
 | DialogEvent | JT_ClearAllAssetBundles<br/>JT_清空所有缓存AB资源  |                           | 清空并释放所有缓存的AB包资源<br/> 仅针对常规资源类AB资源，场景类资源无法通过该方法进行资源释放                                                        |
