@@ -31,7 +31,7 @@ SkeletonGraphic 在 UI 层面加载，因此在 Unity 编辑器中需要创建�
 
 [文件结构图](https://github.com/MCSModder/JTools/blob/master/Wiki/Spine/%E5%B0%8F%E6%B1%9F_Canvas%E8%AE%BE%E7%BD%AE.png)
 
-![文件结构图](小江_Canvas设置.png)
+![文件结构图](https://github.com/MCSModder/JTools/blob/master/Wiki/Spine/%E5%B0%8F%E6%B1%9F_Canvas%E8%AE%BE%E7%BD%AE.png)
 
 1. 其中项目所在的场景名称随意，因为动态立绘不同于动态CG，不是通过场景加载的，因此可以任意命名
 2. 立绘数据的主体是一个空的 GameObject 对象，该对象用于控制角色定位，因此务必要创建该层。同时将其命名为角色id
