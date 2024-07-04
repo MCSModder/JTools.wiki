@@ -76,7 +76,7 @@ SkeletonGraphic 在 UI 层面加载，因此在 Unity 编辑器中需要创建�
 ### 数据导入方式
 
 > Spine 立绘的数据导入依赖 **AB 资源管理器** 来实现，如果您还不了解 JTools 的 **AB 资源管理器**
-> 可以参考[AB资源管理器](../AssetBundle/index.md)内的相关介绍
+> 可以参考[AB资源管理器](https://github.com/MCSModder/JTools/wiki/AB-%E8%B5%84%E6%BA%90%E7%AE%A1%E7%90%86%E5%99%A8)内的相关介绍
 
 正如 **AB 资源管理器** 中介绍的，您可以将 AssetBundle 资源存放到任意路径内，但是我仍旧建议您将其存放到推荐的*默认路径*
 内，以防止和其他工具库的资源加载发生冲突。
@@ -85,7 +85,7 @@ SkeletonGraphic 在 UI 层面加载，因此在 Unity 编辑器中需要创建�
 
 将 AssetBundle 资源存放好后，即可通过 **AssetBundle.Inst.LoadAvatarSpine** 方法来进行加载,之后即可在游戏中看到替换后的效果了。
 
-> 相关 AssetBundle 操作除了参考 [AB资源管理器](../AssetBundle/index.md)
+> 相关 AssetBundle 操作除了参考 [AB资源管理器](https://github.com/MCSModder/JTools/wiki/AB-%E8%B5%84%E6%BA%90%E7%AE%A1%E7%90%86%E5%99%A8)
 > 外，还可参考 [Next指令扩展](../Next/index.md#assetbundle-相关指令) 中的 Spine 部分
 
 ### Spine 配置文件
