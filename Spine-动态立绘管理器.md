@@ -43,9 +43,9 @@ SkeletonGraphic 在 UI 层面加载，因此在 Unity 编辑器中需要创建�
 
 > 可以通过在 Unity 资源界面右键，选择 Spine 选项的第三项来快捷创建，该对象的名称不做要求
 
-[Skeleton设置图](小江_Skeleton设置.png)
+[Skeleton设置图](https://github.com/MCSModder/JTools/blob/master/Wiki/Spine/%E5%B0%8F%E6%B1%9F_Skeleton%E8%AE%BE%E7%BD%AE.png)
 
-![Skeleton设置图](小江_Skeleton设置.png)
+![Skeleton设置图](https://github.com/MCSModder/JTools/blob/master/Wiki/Spine/%E5%B0%8F%E6%B1%9F_Skeleton%E8%AE%BE%E7%BD%AE.png)
 
 - 其中 SkeletonGraphic 的默认大小比例如右上方所示，请务必选择中心基准 同时保持默认大小
 
