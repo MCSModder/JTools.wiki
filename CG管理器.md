@@ -28,7 +28,7 @@ JTools 提供的静态CG加载方式，与 Next 框架所提供的 CG 显示并�
 或者通过 AssetBundle 的资源载入方式，将CG文件存放在 Unity 资源目录的 /Assets/CG 路径内。
 
 > 如果通过 AssetBundle 的方式载入静态资源，也可以通过 AssetBundleManager.Inst.LoadAsset 方法来加载资源<br/>
-> 相关的使用说明请参考[AB 资源管理器](../AssetBundle/index.md)
+> 相关的使用说明请参考[AB 资源管理器](https://github.com/MCSModder/JTools/wiki/AB-%E8%B5%84%E6%BA%90%E7%AE%A1%E7%90%86%E5%99%A8)
 
 ### 静态CG调用方法
 
@@ -72,7 +72,7 @@ JTools 同时支持动态 Spine 类型的 CG 显示，可以在游戏内加载�
 
 这里和导出动态立绘不同的是，不再需要将CG压制成预制体，而是直接将当前场景打包。这样做的好处是你可以将多个CG场景打包到一起，同时还能复用一些资源来节约空间。
 
-将打包后的场景 AssetBundle 数据存放到任意路径，通过[AB 资源管理器](../AssetBundle/index.md)
+将打包后的场景 AssetBundle 数据存放到任意路径，通过[AB 资源管理器](https://github.com/MCSModder/JTools/wiki/AB-%E8%B5%84%E6%BA%90%E7%AE%A1%E7%90%86%E5%99%A8)
 中的相关方法将场景资源加载到游戏中，即可正常调用动态CG背景了。
 
 同样的，动态CG的 AssetBundle 资源也有一个推荐的默认存放路径，还请尽可能参照此路径存放数据。
