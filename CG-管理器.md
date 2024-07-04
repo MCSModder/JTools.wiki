@@ -55,7 +55,7 @@ JTools 同时支持动态 Spine 类型的 CG 显示，可以在游戏内加载�
 #### Unity 动态场景制作
 
 >
-动态CG的制作方式和动态立绘的制作方式类似，这里也可以直接参考动态立绘的制作教程 [Spine 动态立绘管理器](../Spine/index.md#创建并调整数据)
+动态CG的制作方式和动态立绘的制作方式类似，这里也可以直接参考动态立绘的制作教程 [Spine 动态立绘管理器](https://github.com/MCSModder/JTools/wiki/Spine-%E5%8A%A8%E6%80%81%E7%AB%8B%E7%BB%98%E7%AE%A1%E7%90%86%E5%99%A8)
 
 [文件结构图](动态CG项目结构.png)
 
